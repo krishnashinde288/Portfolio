@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishna Shinde | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body data-theme="light">
+    <!-- Bubble trail is created dynamically via JS -->
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#" class="logo serif">K.R.S.</a>
+        <div class="nav-links">
+            <a href="#hero">Home</a>
+            <a href="resume.pdf" download="Krishna_Shinde_Resume.pdf">Resume</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <button id="theme-toggle" class="theme-toggle">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="blob-container">
+            <div class="blob blob1"></div>
+            <div class="blob blob2"></div>
+            <div class="blob blob3"></div>
+        </div>
+
+        <h1 class="serif reveal">Krishna Shinde</h1>
+        <p class="tagline reveal">Building innovative and scalable digital solutions</p>
+        <p class="subtext reveal">Computer Science Engineer | Developer | Problem Solver</p>
+
+        <div class="hero-btns reveal">
+          <a href="#projects" class="btn">Explore My Work</a>
+          <a href="resume.pdf" download="Krishna_Shinde_Resume.pdf" class="btn secondary">Download Resume</a>
+        </div>
+
+        <div class="scroll-indicator">
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </section>
+
+
+
+    <!-- About Me Section -->
+    <section id="about" class="about">
+        <div class="container container-content reveal">
+            <div class="about-card">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <p>
+                        I’m a Computer Science Engineer focused on building meaningful digital experiences. I enjoy
+                        combining technical logic with practical design, whether it’s through developing applications,
+                        organizing large-scale events, or developing ideas that deliver real-world value.
+                    </p>
+                </div>
+
+                <div class="about-highlights">
+                    <div class="highlight">
+                        <i class="fa-solid fa-code"></i>
+                        <h4>Foundations</h4>
+                        <p>Strong base in programming and problem-solving.</p>
+                    </div>
+                    <div class="highlight">
+                        <i class="fa-solid fa-rocket"></i>
+                        <h4>Impact</h4>
+                        <p>Driven by building scalable solutions for real-world problems.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title reveal">My Projects</h2>
+            <div class="projects-grid">
+
+                <!-- Project 4: Ghar Ki Rasoi (Featured) -->
+                <div class="project-card reveal">
+                    <div class="inner-content">
+                        <h3 class="project-title">Ghar Ki Rasoi</h3>
+                        <p class="project-desc">Web platform connecting home chefs with customers. Enables homemade food
+                            ordering with an intuitive interface.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Supabase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 1 -->
+                <div class="project-card reveal">
+                    <div class="inner-content">
+                        <h3 class="project-title">Recipe Book Application</h3>
+                        <p class="project-desc">Java-based recipe management system built using core OOP concepts and
+                            efficient data handling.</p>
+                        <div class="project-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">Eclipse IDE</span>
+                            <span class="tag">OOP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reveal">
+                    <div class="inner-content">
+                        <h3 class="project-title">Call Center Queue System</h3>
+                        <p class="project-desc">C-based system using queue data structures to simulate real-world call
+                            handling scenarios.</p>
+                        <div class="project-tags">
+                            <span class="tag">C</span>
+                            <span class="tag">Data Structures</span>
+                            <span class="tag">Algorithms</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card reveal">
+                    <div class="inner-content">
+                        <h3 class="project-title">Parking Management System</h3>
+                        <p class="project-desc">DBMS-based project handling vehicle entry, exit, and allocation with
+                            efficient storage and retrieval.</p>
+                        <div class="project-tags">
+                            <span class="tag">DBMS</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Database Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card reveal">
+                    <div class="inner-content">
+                        <h3 class="project-title">Rain Detector</h3>
+                        <p class="project-desc">IoT project using Arduino to detect rain via sensors and trigger
+                            real-world
+                            alerts.</p>
+                        <div class="project-tags">
+                            <span class="tag">Arduino</span>
+                            <span class="tag">IoT</span>
+                            <span class="tag">Embedded Systems</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Leadership -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title reveal">Experience & Leadership</h2>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="experience-card">
+                        <h3 class="role">Student Council – Publicity</h3>
+                        <p class="company">College Council</p>
+                        <ul class="exp-details">
+                            <li>Headed event promotions and communication strategies to enhance event visibility.</li>
+                            <li>Managed digital and physical outreach, ensuring high engagement for college events.</li>
+                            <li>Coordinated with multiple teams to streamline event promotion and branding.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="experience-card">
+                        <h3 class="role">Joint Treasurer</h3>
+                        <p class="company">Leo Club</p>
+                        <ul class="exp-details">
+                            <li>Managed club finances and budgeting for multiple community events.</li>
+                            <li>Contributed to organizing large-scale social impact projects.</li>
+                            <li>Demonstrated leadership and effective teamwork in high-pressure environments.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title reveal">Skills & Tools</h2>
+            <div class="skills-grid">
+
+                <div class="skill-category reveal">
+                    <i class="fa-solid fa-code skill-category-icon"></i>
+                    <h3>Programming</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill">Java</span>
+                        <span class="skill-pill">C</span>
+                        <span class="skill-pill">Python</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal">
+                    <i class="fa-solid fa-brain skill-category-icon"></i>
+                    <h3>Core Concepts</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill">DSA</span>
+                        <span class="skill-pill">DBMS</span>
+                        <span class="skill-pill">SQL</span>
+                        <span class="skill-pill">MySQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal">
+                    <i class="fa-solid fa-globe skill-category-icon"></i>
+                    <h3>Web Tech</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill">HTML5</span>
+                        <span class="skill-pill">CSS3</span>
+                        <span class="skill-pill">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal">
+                    <i class="fa-solid fa-wrench skill-category-icon"></i>
+                    <h3>Tools</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill">Eclipse</span>
+                        <span class="skill-pill">VS Code</span>
+                        <span class="skill-pill">Git</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal">
+                    <i class="fa-solid fa-user-group skill-category-icon"></i>
+                    <h3>Soft Skills</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill">Leadership</span>
+                        <span class="skill-pill">Publicity</span>
+                        <span class="skill-pill">Problem-solving</span>
+                        <span class="skill-pill">Communication</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Goals (Vision Board) -->
+    <section id="future" class="future">
+        <div class="container">
+            <h2 class="section-title reveal">Future Goals</h2>
+            <div class="vision-board">
+
+                <div class="vision-card reveal" style="--rot: -2deg; --clr: #D4A5A5;">
+                    <h3 class="vision-title">Innovation</h3>
+                    <p>Exploring innovative ideas with real-world impact and scalable potential.</p>
+                </div>
+
+                <div class="vision-card reveal" style="--rot: 3deg; --clr: #e6e6fa;">
+                    <h3 class="vision-title">Expertise</h3>
+                    <p>Grow as a software developer, mastering scalable systems and leading edge technologies.</p>
+                </div>
+
+                <div class="vision-card reveal" style="--rot: -1deg; --clr: #f5f5dc;">
+                    <h3 class="vision-title">Impact</h3>
+                    <p>Create meaningful projects that solve real-world problems and add value to users' lives.</p>
+                </div>
+
+                <div class="vision-card reveal" style="--rot: 2deg; --clr: #FAD0C4;">
+                    <h3 class="vision-title">Vision</h3>
+                    <p>Passionate about combining technology and practical design in impactful ways.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Beyond Code -->
+    <section id="beyond" class="beyond">
+        <div class="container">
+            <h2 class="section-title reveal">Beyond Code</h2>
+            <div class="beyond-code-grid reveal">
+                <span class="trait">Interest in building meaningful ideas</span>
+                <span class="trait">Enjoy organizing events</span>
+                <span class="trait">Curious and detail-oriented</span>
+                <span class="trait">Tech with real-world impact</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content reveal">
+                <h2 class="section-title">Let’s Create Together</h2>
+                <p>Feel free to reach out for collaborations or just a friendly hello!</p>
+                <a href="mailto:krishnarshinde28@gmail.com" class="contact-email">krishnarshinde28@gmail.com</a>
+
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/krishna-shinde-2103a338a?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                        target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/krishnashinde288" target="_blank"><i
+                            class="fa-brands fa-github"></i></a>
+                    <a href="https://www.instagram.com/kriii.core/" target="_blank"><i
+                            class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 40px; text-align: center; color: var(--text-dim); font-size: 0.9rem;">
+        &copy; 2024 Krishna Shinde. Designed with &hearts;
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
